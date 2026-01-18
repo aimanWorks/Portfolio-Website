@@ -5747,6 +5747,17 @@ html {
 	min-width: 180px;
 }
 
+.confirmation-actions .btn--stroke {
+	color: var(--color-white);
+	border-color: rgba(255, 255, 255, 0.2);
+}
+
+.confirmation-actions .btn--stroke:hover {
+	background-color: var(--color-white) !important;
+	border-color: var(--color-white);
+	color: var(--color-black);
+}
+
 /* Responsive adjustments */
 @media screen and (max-width: 600px) {
 	.confirmation-content {
