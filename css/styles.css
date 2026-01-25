@@ -3635,15 +3635,35 @@ td:last-child {
 	font-weight: 500;
 	line-height: 1.15;
 	margin-top: 0;
-	margin-bottom: var(--vspace-1_25);
+	margin-bottom: var(--vspace-0_5);
 	color: var(--color-3);
+}
+
+.s-intro__content-role h3 {
+	font-family: var(--font-1);
+	font-size: var(--text-md);
+	font-weight: 300;
+	text-transform: uppercase;
+	letter-spacing: 0.3em;
+	color: rgba(255, 255, 255, 0.7);
+	margin-top: 0;
+	margin-bottom: var(--vspace-1);
+}
+
+.s-intro__content-desc {
+	font-size: 1.1em;
+	line-height: 1.8;
+	color: rgba(255, 255, 255, 0.8);
+	max-width: 650px;
+	margin-bottom: var(--vspace-2);
 }
 
 .s-intro__content-media {
 	grid-column: 12/-1;
 	grid-row: span 2;
 	justify-self: end;
-	align-self: center;
+	align-self: start;
+	margin-top: var(--vspace-1);
 }
 
 .s-intro__content-media-inner {
@@ -3749,6 +3769,9 @@ td:last-child {
 .s-intro__content-media img,
 .s-intro__content-media .lines,
 .s-intro__content-title,
+.s-intro__content-role,
+.s-intro__content-desc,
+.s-intro__content-btns,
 .s-intro__content-pretitle,
 .s-intro__scroll-down {
 	transition-timing-function: cubic-bezier(0.28, 0.12, 0.22, 1);
@@ -3777,6 +3800,9 @@ td:last-child {
 }
 
 .s-intro__content-title,
+.s-intro__content-role,
+.s-intro__content-desc,
+.s-intro__content-btns,
 .s-intro__scroll-down {
 	transition-property: opacity, transform;
 	transform: translateY(150px);
@@ -3802,8 +3828,14 @@ td:last-child {
 }
 
 .no-js .s-intro__content-title,
+.no-js .s-intro__content-role,
+.no-js .s-intro__content-desc,
+.no-js .s-intro__content-btns,
 .no-js .s-intro__scroll-down,
 .ss-show .s-intro__content-title,
+.ss-show .s-intro__content-role,
+.ss-show .s-intro__content-desc,
+.ss-show .s-intro__content-btns,
 .ss-show .s-intro__scroll-down {
 	opacity: 1;
 	transform: translateY(0);
@@ -3826,7 +3858,27 @@ td:last-child {
 
 .no-js .s-intro__content-title,
 .ss-show .s-intro__content-title {
-	transition-delay: 1.5s;
+	transition-delay: 1.2s;
+}
+
+.no-js .s-intro__content-title,
+.ss-show .s-intro__content-title {
+	transition-delay: 1.0s;
+}
+
+.no-js .s-intro__content-role,
+.ss-show .s-intro__content-role {
+	transition-delay: 1.2s;
+}
+
+.no-js .s-intro__content-desc,
+.ss-show .s-intro__content-desc {
+	transition-delay: 1.4s;
+}
+
+.no-js .s-intro__content-btns,
+.ss-show .s-intro__content-btns {
+	transition-delay: 1.6s;
 }
 
 .no-js .s-intro__scroll-down,
