@@ -4162,7 +4162,8 @@ td:last-child {
 
 /* Design Token System
    ------------------------------------------------------------------- */
-.s-education {
+.s-education,
+.s-experience {
 	/* Spacing scale - mobile-first with larger values */
 	--edu-space-xs: clamp(0.75rem, 2vw, 1rem);
 	--edu-space-sm: clamp(1rem, 2.5vw, 1.5rem);
@@ -4212,7 +4213,8 @@ td:last-child {
 
 /* Section Container
    ------------------------------------------------------------------- */
-.s-education {
+.s-education,
+.s-experience {
 	padding-block: var(--edu-space-2xl);
 	background-color: var(--edu-color-surface);
 	container-type: inline-size;
@@ -4434,7 +4436,8 @@ td:last-child {
 /* Mobile Optimizations 
    ------------------------------------------------------------------- */
 @media screen and (max-width: 600px) {
-	.s-education {
+	.s-education,
+	.s-experience {
 		padding-block: var(--edu-space-xl);
 	}
 
@@ -4516,7 +4519,10 @@ td:last-child {
 
 	.s-education *,
 	.s-education *::before,
-	.s-education *::after {
+	.s-education *::after,
+	.s-experience *,
+	.s-experience *::before,
+	.s-experience *::after {
 		animation-duration: 0.01ms !important;
 		animation-iteration-count: 1 !important;
 		transition-duration: 0.01ms !important;
@@ -4531,7 +4537,8 @@ td:last-child {
 /* Print Styles - Progressive Enhancement
    ------------------------------------------------------------------- */
 @media print {
-	.s-education {
+	.s-education,
+	.s-experience {
 		padding-block: 2rem;
 	}
 
@@ -5853,4 +5860,432 @@ html {
 	.s-project-nav .post-nav__next {
 		margin-left: 0;
 	}
+}
+/* ===================================================================
+ * # SKILLS SECTION
+ * ------------------------------------------------------------------- */
+
+.s-skills {
+    background-color: #0a0a0a;
+    padding: var(--vspace-5) 0;
+}
+
+.s-skills .section-header {
+    margin-bottom: var(--vspace-3);
+}
+
+/* Skills Category */
+.skills-category {
+    margin-bottom: var(--vspace-2_5);
+}
+
+.skills-category__title {
+    font-family: var(--font-2);
+    font-size: var(--text-lg);
+    color: var(--color-white);
+    text-align: center;
+    margin-bottom: var(--vspace-1_25);
+    position: relative;
+    display: inline-block;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: 600;
+}
+
+.skills-category__title::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--color-1);
+}
+
+/* Skills Grid - Professional layout for 4 items */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    justify-content: center; /* Ensures the grid items are centered within the max-width container */
+}
+
+/* Skill Item Card */
+.skill-item {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    padding: 28px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.skill-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(234, 144, 16, 0.3);
+    border-color: var(--color-1);
+}
+
+.skill-item__icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill-item__icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: var(--color-1);
+    transition: all 0.3s ease;
+}
+
+.skill-item:hover .skill-item__icon svg {
+    stroke: var(--color-1);
+    filter: drop-shadow(0 0 8px rgba(234, 144, 16, 0.6));
+}
+
+.skill-item__name {
+    font-family: var(--font-1);
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--color-white);
+    margin-bottom: 6px;
+    line-height: 1.3;
+}
+
+.skill-item__desc {
+    font-size: 13px;
+    color: #999;
+    line-height: 1.4;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .skills-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+        max-width: 900px;
+    }
+    
+    .skill-item {
+        padding: 24px 16px;
+        min-height: 150px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+    
+    .skill-item {
+        padding: 20px 14px;
+        min-height: 140px;
+    }
+    
+    .skill-item__icon {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+    
+    .skills-category__title {
+        font-size: var(--text-md);
+    }
+    
+    .skill-item__name {
+        font-size: 15px;
+    }
+    
+    .skill-item__desc {
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .s-skills {
+        padding: var(--vspace-3) 0;
+    }
+    
+    .skills-category {
+        margin-bottom: var(--vspace-2);
+    }
+    
+    .skill-item {
+        padding: 18px 12px;
+        min-height: 130px;
+    }
+    
+    .skill-item__name {
+        font-size: 16px;
+    }
+    
+    .skill-item__desc {
+        font-size: 13px;
+    }
+}
+
+
+/* ============================================================================
+ * EDUCATION & EXPERIENCE TIMELINE SECTIONS
+ * Clean, modular, mobile-first CSS for timeline sections
+ * ============================================================================ */
+
+/* Section Container */
+.s-education,
+.s-experience {
+    padding: 80px 0;
+    background-color: #fefefe;
+}
+
+@media screen and (max-width: 768px) {
+    .s-education,
+    .s-experience {
+        padding: 60px 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .s-education,
+    .s-experience {
+        padding: 48px 0;
+    }
+}
+
+/* Container & Header */
+.education-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+@media screen and (max-width: 480px) {
+    .education-container {
+        padding: 0 16px;
+    }
+}
+
+.education-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+@media screen and (max-width: 768px) {
+    .education-header {
+        margin-bottom: 36px;
+    }
+}
+
+.education-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+    margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+    .education-title {
+        font-size: 28px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .education-title {
+        font-size: 24px;
+    }
+}
+
+/* Timeline Structure */
+.education-timeline {
+    position: relative;
+    padding-left: 32px;
+    margin: 0;
+}
+
+.education-timeline::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(180deg, #EA9010 0%, rgba(234, 144, 16, 0.2) 100%);
+    border-radius: 1px;
+}
+
+@media screen and (max-width: 480px) {
+    .education-timeline {
+        padding-left: 24px;
+    }
+    
+    .education-timeline::before {
+        left: 4px;
+    }
+}
+
+/* Timeline Entries */
+.timeline-entry {
+    position: relative;
+    margin-bottom: 32px;
+}
+
+.timeline-entry:last-child {
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 480px) {
+    .timeline-entry {
+        margin-bottom: 24px;
+    }
+}
+
+/* Timeline Dot */
+.timeline-term {
+    display: block;
+    margin: 0;
+}
+
+.timeline-term::before {
+    content: '';
+    position: absolute;
+    left: -32px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    background: #ffffff;
+    border: 3px solid #EA9010;
+    border-radius: 50%;
+    z-index: 2;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.timeline-entry:hover .timeline-term::before {
+    background: #EA9010;
+    transform: scale(1.15);
+    box-shadow: 0 0 0 4px rgba(234, 144, 16, 0.2);
+}
+
+@media screen and (max-width: 480px) {
+    .timeline-term::before {
+        left: -24px;
+        width: 12px;
+        height: 12px;
+        border-width: 2px;
+    }
+}
+
+/* Timeline Period */
+.timeline-period {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #EA9010;
+    margin-bottom: 8px;
+}
+
+.timeline-year {
+    display: inline;
+}
+
+.timeline-separator {
+    color: #EA9010;
+    opacity: 0.6;
+}
+
+/* Timeline Details Card */
+.timeline-details {
+    background: #ffffff;
+    padding: 20px 24px;
+    border-radius: 8px;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    margin: 0;
+}
+
+.timeline-entry:hover .timeline-details {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    border-color: rgba(234, 144, 16, 0.3);
+}
+
+@media screen and (max-width: 480px) {
+    .timeline-details {
+        padding: 16px;
+    }
+}
+
+/* Timeline Content */
+.timeline-degree {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin: 0 0 6px 0;
+    line-height: 1.3;
+}
+
+@media screen and (max-width: 480px) {
+    .timeline-degree {
+        font-size: 16px;
+    }
+}
+
+.timeline-institution {
+    font-size: 14px;
+    font-weight: 500;
+    color: #EA9010;
+    margin: 0 0 10px 0;
+}
+
+.timeline-description {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.6;
+    margin: 0;
+}
+
+@media screen and (max-width: 480px) {
+    .timeline-description {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .timeline-term::before,
+    .timeline-details {
+        transition: none;
+    }
+}
+
+.timeline-entry:focus-within .timeline-details {
+    outline: 2px solid #EA9010;
+    outline-offset: 2px;
 }

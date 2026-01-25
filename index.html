@@ -72,6 +72,7 @@
                         <li><a href="#about">About</a></li>
                         <li><a href="#education">Education</a></li>
                         <li><a href="#skills">Skills</a></li>
+                        <li><a href="#experience">Experience</a></li>
                         <li><a href="#projects">Projects</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul> <!-- s-header__menu-links -->
@@ -331,107 +332,251 @@
             <section id="skills" class="s-skills">
 
                 <div class="row s-skills__content width-sixteen-col">
-                    <div class="column xl-12 grid-block">
+                    <div class="column xl-12">
 
-                        <div class="grid-full section-header text-center">
+                        <div class="section-header text-center">
                             <div class="text-pretitle">Engineering Capabilities</div>
                             <h2 class="text-display-title">
                                 Mastery demonstrated through complexity.
                             </h2>
                             <p class="lead" style="max-width: 800px; margin: 0 auto; color: rgba(255,255,255,0.7);">
                                 I engineer robust, scalable solutions by understanding the deep mechanics of the web,
-                                not just
-                                the syntax.
+                                not just the syntax.
                             </p>
                         </div> <!-- end section-header -->
 
-                        <div class="grid-full s-skills__content-main grid-list-items">
-
-                            <!-- Frontend Architecture -->
-                            <div class="grid-list-items__item skill-card">
-                                <div class="skill-card__header">
-                                    <h3 class="skill-card__title">Frontend Architecture</h3>
+                        <!-- Frontend Architecture -->
+                        <div class="skills-category">
+                            <h3 class="skills-category__title">Frontend</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="skill-item__name">HTML&CSS</h4>
+                                    <p class="skill-item__desc">Web Markup and Styling</p>
                                 </div>
-                                <div class="skill-card__text">
-                                    <div class="skill-group">
-                                        <span class="skill-name">HTML5 & Semantic Markup</span>
-                                        <p class="skill-desc">Architecting accessible, SEO-driven document structures
-                                            that
-                                            separate concerns and maximize screen reader compatibility.</p>
+
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <path d="M12 16v-4M12 8h.01"/>
+                                        </svg>
                                     </div>
-                                    <div class="skill-group">
-                                        <span class="skill-name">Advanced CSS3</span>
-                                        <p class="skill-desc">Implementing performant, hardware-accelerated animations
-                                            and
-                                            responsive layouts (Grid/Flexbox) without framework dependency.</p>
+                                    <h4 class="skill-item__name">JavaScript</h4>
+                                    <p class="skill-item__desc">Scripting Language</p>
+                                </div>
+
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                            <path d="M7 7h10M7 12h10M7 17h10"/>
+                                        </svg>
                                     </div>
-                                    <div class="skill-group">
-                                        <span class="skill-name">Modern JavaScript (ES6+)</span>
-                                        <p class="skill-desc">Building complex, asynchronous event-driven interfaces and
-                                            managing purely functional state logic for maintainable DOM interaction.</p>
+                                    <h4 class="skill-item__name">TypeScript</h4>
+                                    <p class="skill-item__desc">Type-safe JavaScript</p>
+                                </div>
+
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                            <path d="M2 17l10 5 10-5"/>
+                                        </svg>
                                     </div>
+                                    <h4 class="skill-item__name">React</h4>
+                                    <p class="skill-item__desc">Frontend Framework</p>
                                 </div>
                             </div>
+                        </div>
 
-                            <!-- Backend & Systems -->
-                            <div class="grid-list-items__item skill-card">
-                                <div class="skill-card__header">
-                                    <h3 class="skill-card__title">Backend & Systems</h3>
+                        <!-- Backend & Systems -->
+                        <div class="skills-category">
+                            <h3 class="skills-category__title">Backend</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="skill-item__name">RubyonRails</h4>
+                                    <p class="skill-item__desc">Backend Framework</p>
                                 </div>
-                                <div class="skill-card__text">
-                                    <div class="skill-group">
-                                        <span class="skill-name">Java & OOP</span>
-                                        <p class="skill-desc">Designing strictly typed, object-oriented systems with a
-                                            focus on
-                                            inheritance patterns, polymorphism, and thread safety.</p>
-                                    </div>
-                                    <div class="skill-group">
-                                        <span class="skill-name">C++ & Memory Management</span>
-                                        <p class="skill-desc">Optimizing system resources through manual memory
-                                            allocation and
-                                            pointer arithmetic for high-performance computing tasks.</p>
-                                    </div>
-                                    <div class="skill-group">
-                                        <span class="skill-name">Django & ORM</span>
-                                        <p class="skill-desc">Orchestrating secure MVC architectures and optimizing
-                                            database
-                                            queries to prevent N+1 problems in data-heavy applications.</p>
-                                    </div>
-                                </div>
-                            </div>
 
-                            <!-- Engineering Practices -->
-                            <div class="grid-list-items__item skill-card">
-                                <div class="skill-card__header">
-                                    <h3 class="skill-card__title">Engineering Practices</h3>
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <ellipse cx="12" cy="12" rx="10" ry="4"/>
+                                            <path d="M12 2v20"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="skill-item__name">PHP</h4>
+                                    <p class="skill-item__desc">Backend Language</p>
                                 </div>
-                                <div class="skill-card__text">
-                                    <div class="skill-group">
-                                        <span class="skill-name">State Management</span>
-                                        <p class="skill-desc">Designing predictable unidirectional data flows to
-                                            eliminate
-                                            synchronization bugs in complex UIs.</p>
+
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                            <polyline points="14 2 14 8 20 8"/>
+                                        </svg>
                                     </div>
-                                    <div class="skill-group">
-                                        <span class="skill-name">Performance Optimization</span>
-                                        <p class="skill-desc">Minimizing Critical Rendering Path and reducing
-                                            Time-to-Interactive through code splitting and asset compression.</p>
+                                    <h4 class="skill-item__name">Java</h4>
+                                    <p class="skill-item__desc">Object Oriented Programming language</p>
+                                </div>
+
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                            <path d="M2 17l10 5 10-5"/>
+                                        </svg>
                                     </div>
-                                    <div class="skill-group">
-                                        <span class="skill-name">Web Accessibility (a11y)</span>
-                                        <p class="skill-desc">Rigorous adherence to WCAG 2.1 standards to ensure
-                                            inclusivity for
-                                            users with assistive technologies.</p>
-                                    </div>
+                                    <h4 class="skill-item__name">Django</h4>
+                                    <p class="skill-item__desc">Python Framework</p>
                                 </div>
                             </div>
+                        </div>
 
-                        </div> <!-- end grid-list-items -->
+                        <!-- Soft Skills -->
+                        <div class="skills-category">
+                            <h3 class="skills-category__title">Soft Skills</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                            <circle cx="9" cy="7" r="4"/>
+                                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="skill-item__name">Team Collaboration</h4>
+                                    <p class="skill-item__desc">Working effectively in cross-functional teams</p>
+                                </div>
 
-                    </div> <!-- end grid-block-->
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="skill-item__name">Communication</h4>
+                                    <p class="skill-item__desc">Clear technical and non-technical dialogue</p>
+                                </div>
+
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                            <polyline points="22 4 12 14.01 9 11.01"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="skill-item__name">Problem Solving</h4>
+                                    <p class="skill-item__desc">Analytical thinking and creative solutions</p>
+                                </div>
+
+                                <div class="skill-item">
+                                    <div class="skill-item__icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <polyline points="12 6 12 12 16 14"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="skill-item__name">Time Management</h4>
+                                    <p class="skill-item__desc">Prioritizing tasks and meeting deadlines</p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div> <!-- end column -->
                 </div> <!-- end s-skills__content -->
 
             </section> <!-- end s-skills -->
+            
+            <!-- experience
+            ----------------------------------------------- -->
+            <section id="experience" class="s-experience" aria-labelledby="experience-heading">
+
+                <div class="education-container">
+
+                    <header class="education-header">
+                        <p class="text-pretitle" aria-label="Section label">Professional Growth</p>
+                        <h2 id="experience-heading" class="education-title">
+                            Academic Experience
+                        </h2>
+                    </header>
+
+                    <dl class="education-timeline">
+
+                        <!-- Experience 1 -->
+                        <div class="timeline-entry">
+                            <dt class="timeline-term">
+                                <time class="timeline-period" datetime="2025/2026">
+                                    <span class="timeline-year timeline-year--start">2025</span>
+                                    <span class="timeline-separator" aria-hidden="true">—</span>
+                                    <span class="timeline-year timeline-year--end">Present</span>
+                                </time>
+                            </dt>
+                            <dd class="timeline-details">
+                                <h3 class="timeline-degree">Teaching Assistant</h3>
+                                <p class="timeline-institution">University of Management and Technology, Lahore</p>
+                                <p class="timeline-description">
+                                    Assisting faculty in conducting lab sessions for Data Structures and Algorithms. 
+                                    Mentoring over 40 students in code optimization and debugging techniques.
+                                </p>
+                            </dd>
+                        </div>
+
+                        <!-- Experience 2 -->
+                        <div class="timeline-entry">
+                            <dt class="timeline-term">
+                                <time class="timeline-period" datetime="2024/2025">
+                                    <span class="timeline-year timeline-year--start">2024</span>
+                                    <span class="timeline-separator" aria-hidden="true">—</span>
+                                    <span class="timeline-year timeline-year--end">2025</span>
+                                </time>
+                            </dt>
+                            <dd class="timeline-details">
+                                <h3 class="timeline-degree">Research Assistant</h3>
+                                <p class="timeline-institution">UMT AI & Robotics Lab</p>
+                                <p class="timeline-description">
+                                    Contributed to research on optimizing Large Language Models for low-resource environments. 
+                                    Assisted in data preprocessing and model fine-tuning tasks.
+                                </p>
+                            </dd>
+                        </div>
+
+                        <!-- Experience 3 -->
+                        <div class="timeline-entry">
+                            <dt class="timeline-term">
+                                <time class="timeline-period" datetime="2023/2024">
+                                    <span class="timeline-year timeline-year--start">2023</span>
+                                    <span class="timeline-separator" aria-hidden="true">—</span>
+                                    <span class="timeline-year timeline-year--end">2024</span>
+                                </time>
+                            </dt>
+                            <dd class="timeline-details">
+                                <h3 class="timeline-degree">Student Lead</h3>
+                                <p class="timeline-institution">Google Developer Student Clubs (GDSC)</p>
+                                <p class="timeline-description">
+                                    Organized campus-wide technical workshops and hackathons. 
+                                    Focused on promoting open-source contributions and modern web standard practices.
+                                </p>
+                            </dd>
+                        </div>
+
+                    </dl>
+
+                </div>
+
+            </section> <!-- end s-experience -->
 
 
             <!-- # footer 
@@ -749,36 +894,43 @@
     <script src="js/plugins.js"></script>
     <script src="js/main.js"></script>
 
-    <!-- Lazy Loading Script -->
+    <!-- Performance & Animation Script -->
     <script>
         document.addEventListener("DOMContentLoaded", function () {
-            // Lazy load images
-            const lazyImages = document.querySelectorAll('img');
-            lazyImages.forEach(img => {
+            
+            /* Lazy Loading Images */
+            document.querySelectorAll('img').forEach(function(img) {
                 img.setAttribute('loading', 'lazy');
             });
 
-            // Intersection Observer for section animations
-            const observerOptions = {
-                root: null,
-                rootMargin: '0px',
-                threshold: 0.1
-            };
+            /* Timeline Entry Animation - Staggered reveal */
+            var timelineEntries = document.querySelectorAll('.timeline-entry');
+            
+            if ('IntersectionObserver' in window) {
+                var timelineObserver = new IntersectionObserver(function(entries) {
+                    entries.forEach(function(entry, index) {
+                        if (entry.isIntersecting) {
+                            setTimeout(function() {
+                                entry.target.style.opacity = '1';
+                                entry.target.style.transform = 'translateY(0)';
+                            }, index * 100);
+                            timelineObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.15 });
 
-            const observer = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target);
-                    }
+                timelineEntries.forEach(function(entry) {
+                    entry.style.opacity = '0';
+                    entry.style.transform = 'translateY(16px)';
+                    entry.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
+                    timelineObserver.observe(entry);
                 });
-            }, observerOptions);
-
-            const sections = document.querySelectorAll('section:not(#content)');
-            sections.forEach(section => {
-                section.classList.add('lazy-section');
-                observer.observe(section);
-            });
+            } else {
+                /* Fallback for older browsers */
+                timelineEntries.forEach(function(entry) {
+                    entry.style.opacity = '1';
+                });
+            }
         });
     </script>
 </body>
